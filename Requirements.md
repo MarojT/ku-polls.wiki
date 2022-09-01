@@ -1,0 +1,2 @@
+- this program show the polls question each have date and time to finish.
+- 
