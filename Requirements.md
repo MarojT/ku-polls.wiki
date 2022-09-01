@@ -1,3 +1,3 @@
 - this program show the polls question each have date and time to finish.
-- The polls result must not be secret.
+- The polls result must not be hidden.
 - Any visitor can look in the polls and do the survey.
