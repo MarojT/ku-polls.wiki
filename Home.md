@@ -1,4 +1,4 @@
 Welcome to the ku-pools wiki!
 
-[[Vision Statement]] <br>
-[[Requirements]]
+* [[Vision Statement]] <br>
+* [[Requirements]]
