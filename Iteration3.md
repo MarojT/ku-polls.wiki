@@ -9,7 +9,7 @@ Add authentication feature to web page and everyone need to login for voted 1 pe
 1. Add a link to “Login” or “Logout” to the polls index page.
 
 ##Task
-All task record in itration3 board(web here)
+All task record in [itration3 board](https://github.com/users/MarojT/projects/6/views/1)
 
 
 
