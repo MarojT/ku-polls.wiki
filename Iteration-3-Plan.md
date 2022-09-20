@@ -20,12 +20,17 @@ All task record in [itration3 board](https://github.com/users/MarojT/projects/6/
 1. Make users can change their vote feature
 1. Write unit tests to test new features.
 
-##Acceptance Criteria
+## Acceptance Criteria
 1. Application can be logged in and logged out.
 1. Only authenticated users can vote and change their votes.
 1. Anyone can view the list of polls and poll results.
 1. Application passes all unit tests.
 
+## Retrospective
+### What went well
+All requirements have done successfully.
+
+## What didn't go well
 
 
 
